@@ -5,6 +5,7 @@ import uuid
 
 import gradio as gr
 import httpx
+from dotenv import set_key
 
 API_URL = os.getenv("AGENTIC_CARD_PROTECTION_API", "http://127.0.0.1:8000")
 
@@ -13,6 +14,22 @@ def api(method: str, path: str, payload: dict | None = None):
     response = httpx.request(method, f"{API_URL}{path}", json=payload, timeout=60)
     response.raise_for_status()
     return response.json()
+
+
+def save_openrouter_key(key: str):
+    """Persist the provider key only in the local, ignored .env file."""
+    key = key.strip()
+    if not key:
+        return "⚠️ Enter an OpenRouter key first."
+    set_key(".env", "OPENROUTER_API_KEY", key)
+    os.environ["OPENROUTER_API_KEY"] = key
+    return "✅ Key saved locally in .env. It is not displayed or committed."
+
+
+def clear_openrouter_key():
+    """Clear the in-memory key without deleting the local .env value."""
+    os.environ.pop("OPENROUTER_API_KEY", None)
+    return "ℹ️ Key cleared from this running process. The local .env file was unchanged."
 
 
 def queue():
@@ -91,7 +108,16 @@ def sign_off(claim_id: str, handler_id: str):
 
 
 with gr.Blocks(title="Card Trip Protection Operations Console") as demo:
-    gr.Markdown("# Card Trip Protection Operations Console\nPolicy-grounded claim adjudication with auditable human approval gates.\n\n**How to test:** Load a claim → Run adjudication → inspect the result. Use **Approve exception** only when the claim says `waiting_for_sign_off`. Valid handler IDs include `HND-01` and `HND-02`." )
+    gr.Markdown("# Card Trip Protection Operations Console\nPolicy-grounded claim adjudication with auditable human approval gates.\n\n**How to test:** Load a claim → Run adjudication → inspect the result. Use **Human approval (HITL)** only when the claim says `waiting_for_sign_off`. Valid handler IDs include `HND-01` and `HND-02`.")
+    with gr.Accordion("🔐 First-run setup: save OpenRouter key locally", open=True):
+        gr.Markdown("Your key is masked and saved only to `.env` in this local checkout. It is never shown in the UI or committed to Git.")
+        with gr.Row():
+            openrouter_key = gr.Textbox(label="OpenRouter API key", placeholder="sk-or-v1-…", type="password")
+            save_key = gr.Button("Save key locally", variant="primary")
+            clear_key = gr.Button("Clear from memory")
+        key_status = gr.Markdown()
+        save_key.click(save_openrouter_key, inputs=openrouter_key, outputs=key_status)
+        clear_key.click(clear_openrouter_key, outputs=key_status)
     with gr.Row():
         refresh = gr.Button("Refresh queue")
         reset = gr.Button("Reset demo data", variant="secondary")
