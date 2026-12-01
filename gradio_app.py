@@ -68,7 +68,11 @@ def run_claim(claim_id: str):
         run(claim_id, str(uuid.uuid4()))
         return "✅ Adjudication completed. Click Load claim to view the audit trail."
     except Exception as error:
-        return f"❌ Adjudication could not finish: {error}. Use Restart claim or Reset demo data and try again."
+        try:
+            api("POST", f"/api/claims/{claim_id}/reset")
+        except Exception:
+            pass
+        return f"❌ Adjudication stopped: {error}. The claim was reset so you can try again."
 
 
 def reset_demo():
@@ -142,6 +146,10 @@ with gr.Blocks(title="Card Trip Protection Operations Console") as demo:
     run_button.click(run_claim, inputs=claim_id, outputs=message)
     signoff.click(sign_off, inputs=[claim_id, handler_id], outputs=message)
     demo.load(queue, outputs=queue_table)
+    # Keep the queue and selected claim synchronized while the agent works.
+    live_refresh = gr.Timer(2.0)
+    live_refresh.tick(queue, outputs=queue_table)
+    live_refresh.tick(claim_detail, inputs=claim_id, outputs=[detail, audit, decision])
 
 if __name__ == "__main__":
-    demo.launch()
+    demo.queue(default_concurrency_limit=4).launch()
