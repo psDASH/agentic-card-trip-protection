@@ -770,12 +770,12 @@
       {
         "name": "Hospital itemized bill",
         "type": "invoice",
-        "content": "Lakes District Hospital, Queenstown. Owen Gallagher, July 25 and 26, 2026. Emergency assessment $612.40. Wound dressing $34.20. X-rays $284.75. MRI $1,148.90. Blood tests $96.40. Orthopedic consultation $395.00. Knee aspiration $212.60. Overnight observation $640.00. Knee brace $145.50. Crutches $59.95. Pain relief $23.80. Anti-inflammatories $18.65. July 30, 2026: orthopedic review $165.00."
+        "content": "Lakes District Hospital, Queenstown. Meera Collins, July 25 and 26, 2026. Emergency assessment $612.40. Wound dressing $34.20. X-rays $284.75. MRI $1,148.90. Blood tests $96.40. Orthopedic consultation $395.00. Knee aspiration $212.60. Overnight observation $640.00. Knee brace $145.50. Crutches $59.95. Pain relief $23.80. Anti-inflammatories $18.65. July 30, 2026: orthopedic review $165.00."
       },
       {
         "name": "Medical records",
         "type": "medical_record",
-        "content": "Lakes District Hospital, July 25, 2026. Owen Gallagher, 49. Partial tear of the right medial collateral ligament from a slip on a hiking track. History: right knee pain seen by his own physician on March 13, 2026, rest advised, resolved; no treatment or symptoms since. Physiotherapy prescribed, three sessions. Reviewed July 30, fit to fly home on August 3."
+        "content": "Lakes District Hospital, July 25, 2026. Meera Collins, 49. Partial tear of the right medial collateral ligament from a slip on a hiking track. History: right knee pain seen by his own physician on March 13, 2026, rest advised, resolved; no treatment or symptoms since. Physiotherapy prescribed, three sessions. Reviewed July 30, fit to fly home on August 3."
       },
       {
         "name": "Physiotherapy and pharmacy receipts",
@@ -790,7 +790,7 @@
       {
         "name": "Denver invoice",
         "type": "invoice",
-        "content": "Front Range Orthopedics, Denver, August 12, 2026. Follow-up consultation, Owen Gallagher: $350.00."
+        "content": "Front Range Orthopedics, Denver, August 12, 2026. Follow-up consultation, Meera Collins: $350.00."
       }
     ],
     "status": "open"
@@ -954,7 +954,7 @@
       {
         "name": "Physician's statement",
         "type": "physician_statement",
-        "content": "Novant Health Heart and Vascular Institute, Charlotte, August 17, 2026. James Haines was admitted on August 14, 2026 with a heart attack and will need help at home for several weeks. His cousin, Robert Haines, is his main carer. Dr. Aaron Whitley, MD."
+        "content": "Novant Health Heart and Vascular Institute, Charlotte, August 17, 2026. James Haines was admitted on August 14, 2026 with a heart attack and will need help at home for several weeks. His cousin, Rajiv Sterling, is his main carer. Dr. Aaron Whitley, MD."
       },
       {
         "name": "Cancellation confirmations",
@@ -1095,7 +1095,7 @@
       {
         "name": "Police report",
         "type": "police_report",
-        "content": "Policia Municipal de Tulum, report TUL-2026-4471, July 28, 2026, 16:10. Brianna Walsh reports her beach bag taken from the sand at Playa Paraiso while she was swimming, between about 13:30 and 13:50."
+        "content": "Policia Municipal de Tulum, report TUL-2026-4471, July 28, 2026, 16:10. Diya Campbell reports her beach bag taken from the sand at Playa Paraiso while she was swimming, between about 13:30 and 13:50."
       },
       {
         "name": "Receipts",

@@ -13,7 +13,7 @@ def test_list_claims(client):
     assert {claim["status"] for claim in claims} == {"waiting"}
     assert claims[0] == {
         "claim_id": "CLM-1001",
-        "customer_name": "Maya Patel",
+        "customer_name": "Madhuri Kapoor",
         "claim_type": "trip_delay",
         "summary": "Flight home canceled by the airline, rebooked the next morning",
         "amount_claimed": 420.0,
@@ -26,7 +26,7 @@ def test_list_claims(client):
 
 def test_get_claim(client):
     claim = client.get("/api/claims/CLM-1001").json()
-    assert claim["customer_name"] == "Maya Patel"
+    assert claim["customer_name"] == "Madhuri Kapoor"
     assert claim["story"].startswith("My flight home from Rome")
     assert len(claim["items"]) == 3
     assert len(claim["documents"]) == 4

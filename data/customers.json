@@ -1,7 +1,7 @@
 [
   {
     "customer_id": "CUS-3001",
-    "name": "Maya Patel",
+    "name": "Madhuri Kapoor",
     "email": "maya.patel@example.com",
     "phone": "+1 201 555 0143",
     "date_of_birth": "1988-03-14",
@@ -26,7 +26,7 @@
   },
   {
     "customer_id": "CUS-3002",
-    "name": "Tom Becker",
+    "name": "Arjun Mercer",
     "email": "tom.becker@example.com",
     "phone": "+1 414 555 0187",
     "date_of_birth": "1979-11-02",
@@ -60,7 +60,7 @@
   },
   {
     "customer_id": "CUS-3003",
-    "name": "Aiko Tanaka",
+    "name": "Alisha Bennett",
     "email": "aiko.tanaka@example.com",
     "phone": "+1 206 555 0121",
     "date_of_birth": "1991-07-25",
@@ -75,7 +75,7 @@
   },
   {
     "customer_id": "CUS-3004",
-    "name": "Danielle Okafor",
+    "name": "Rohan Ellis",
     "email": "danielle.okafor@example.com",
     "phone": "+1 404 555 0166",
     "date_of_birth": "1985-01-30",
@@ -90,7 +90,7 @@
   },
   {
     "customer_id": "CUS-3005",
-    "name": "Oliver Grant",
+    "name": "Kavya Brooks",
     "email": "oliver.grant@example.com",
     "phone": "+1 303 555 0109",
     "date_of_birth": "1982-09-09",
@@ -105,7 +105,7 @@
   },
   {
     "customer_id": "CUS-3007",
-    "name": "Greg Kowalski",
+    "name": "Devika Morgan",
     "email": "greg.kowalski@example.com",
     "phone": "+1 412 555 0178",
     "date_of_birth": "1990-04-18",
@@ -120,7 +120,7 @@
   },
   {
     "customer_id": "CUS-3008",
-    "name": "Dorothy Gale",
+    "name": "Sameer Carter",
     "email": "dorothy.gale@example.com",
     "phone": "+1 620 555 0139",
     "date_of_birth": "2002-06-10",
@@ -135,7 +135,7 @@
   },
   {
     "customer_id": "CUS-3009",
-    "name": "Sofia Reyes",
+    "name": "Tara Malhotra",
     "email": "sofia.reyes@example.com",
     "phone": "+1 512 555 0134",
     "date_of_birth": "1994-12-06",
@@ -150,7 +150,7 @@
   },
   {
     "customer_id": "CUS-3010",
-    "name": "Stuart Price",
+    "name": "Nikhil Rao",
     "email": "stuart.price@example.com",
     "phone": "+1 818 555 0161",
     "date_of_birth": "1978-08-23",
@@ -165,7 +165,7 @@
   },
   {
     "customer_id": "CUS-3011",
-    "name": "Owen Gallagher",
+    "name": "Meera Collins",
     "email": "owen.gallagher@example.com",
     "phone": "+1 617 555 0182",
     "date_of_birth": "1990-09-02",
@@ -180,7 +180,7 @@
   },
   {
     "customer_id": "CUS-3012",
-    "name": "Hadley Richards",
+    "name": "Aditya Verma",
     "email": "hadley.richards@example.com",
     "phone": "+1 708 555 0122",
     "date_of_birth": "1991-11-09",
@@ -195,7 +195,7 @@
   },
   {
     "customer_id": "CUS-3013",
-    "name": "Brian O'Connell",
+    "name": "Priya Lawson",
     "email": "brian.oconnell@example.com",
     "phone": "+1 773 555 0190",
     "date_of_birth": "1980-08-16",
@@ -210,7 +210,7 @@
   },
   {
     "customer_id": "CUS-3014",
-    "name": "Jordan Ellis-Wright",
+    "name": "Kabir Shah",
     "email": "jordan.elliswright@example.com",
     "phone": "+1 816 555 0142",
     "date_of_birth": "1994-06-30",
@@ -225,7 +225,7 @@
   },
   {
     "customer_id": "CUS-3015",
-    "name": "Kate Callister",
+    "name": "Ananya Reed",
     "email": "kate.callister@example.com",
     "phone": "+1 847 555 0125",
     "date_of_birth": "1981-12-25",
@@ -240,7 +240,7 @@
   },
   {
     "customer_id": "CUS-3016",
-    "name": "Robert Haines",
+    "name": "Rajiv Sterling",
     "email": "robert.haines@example.com",
     "phone": "+1 813 555 0173",
     "date_of_birth": "1965-02-03",
@@ -255,7 +255,7 @@
   },
   {
     "customer_id": "CUS-3017",
-    "name": "Emily Nguyen",
+    "name": "Isha Morgan",
     "email": "emily.nguyen@example.com",
     "phone": "+1 503 555 0137",
     "date_of_birth": "1996-10-13",
@@ -270,7 +270,7 @@
   },
   {
     "customer_id": "CUS-3018",
-    "name": "Hector Villanueva",
+    "name": "Vikram Hayes",
     "email": "hector.villanueva@example.com",
     "phone": "+1 210 555 0139",
     "date_of_birth": "1987-07-04",
@@ -285,7 +285,7 @@
   },
   {
     "customer_id": "CUS-3019",
-    "name": "Victor Salazar",
+    "name": "Neha Patel",
     "email": "victor.salazar@example.com",
     "phone": "+1 305 555 0114",
     "date_of_birth": "1977-07-07",
@@ -319,7 +319,7 @@
   },
   {
     "customer_id": "CUS-3020",
-    "name": "Nadia Rahman",
+    "name": "Aarav Wilson",
     "email": "nadia.rahman@example.com",
     "phone": "+1 718 555 0152",
     "date_of_birth": "1992-05-19",
@@ -334,7 +334,7 @@
   },
   {
     "customer_id": "CUS-3021",
-    "name": "Camille Fontaine",
+    "name": "Sanya Lewis",
     "email": "camille.fontaine@example.com",
     "phone": "+1 773 555 0148",
     "date_of_birth": "1992-02-19",
@@ -349,7 +349,7 @@
   },
   {
     "customer_id": "CUS-3022",
-    "name": "Caroline Hubbard",
+    "name": "Karan Mitchell",
     "email": "caroline.hubbard@example.com",
     "phone": "+1 626 555 0191",
     "date_of_birth": "1961-05-30",
@@ -364,7 +364,7 @@
   },
   {
     "customer_id": "CUS-3023",
-    "name": "Stephanie Marsh",
+    "name": "Riya Thompson",
     "email": "stephanie.marsh@example.com",
     "phone": "+1 214 555 0114",
     "date_of_birth": "1980-06-17",
@@ -379,7 +379,7 @@
   },
   {
     "customer_id": "CUS-3024",
-    "name": "Isabel Moreno",
+    "name": "Varun Das",
     "email": "isabel.moreno@example.com",
     "phone": "+1 718 555 0152",
     "date_of_birth": "1995-03-28",

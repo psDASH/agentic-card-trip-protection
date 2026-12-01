@@ -31,12 +31,12 @@
       {
         "name": "Meridian Air cancellation notice",
         "type": "carrier_report",
-        "content": "Meridian Air. Flight MA 611 Rome FCO to Newark EWR, scheduled departure June 18, 2026 at 11:40, was canceled because of crew availability. Passenger Maya Patel was rebooked on MA 613, which departed June 19, 2026 at 06:55."
+        "content": "Meridian Air. Flight MA 611 Rome FCO to Newark EWR, scheduled departure June 18, 2026 at 11:40, was canceled because of crew availability. Passenger Madhuri Kapoor was rebooked on MA 613, which departed June 19, 2026 at 06:55."
       },
       {
         "name": "Hotel receipt",
         "type": "receipt",
-        "content": "Hotel Aurelia Fiumicino. Guest: Maya Patel. One night, June 18 to June 19, 2026. Total paid: $245.00."
+        "content": "Hotel Aurelia Fiumicino. Guest: Madhuri Kapoor. One night, June 18 to June 19, 2026. Total paid: $245.00."
       },
       {
         "name": "Meal receipts",
@@ -98,7 +98,7 @@
       {
         "name": "Northwind Airlines lost baggage report",
         "type": "carrier_report",
-        "content": "Northwind Airlines property irregularity report PRG-NW-48213, filed June 21, 2026 at Prague airport by passenger Tom Becker. One checked bag, tag NW 771204, not delivered."
+        "content": "Northwind Airlines property irregularity report PRG-NW-48213, filed June 21, 2026 at Prague airport by passenger Arjun Mercer. One checked bag, tag NW 771204, not delivered."
       },
       {
         "name": "Northwind Airlines settlement letter",
@@ -135,12 +135,12 @@
       {
         "name": "Hospital itemized bill",
         "type": "invoice",
-        "content": "Hospital Santa Clara, Lisbon. Patient: Aiko Tanaka. June 27, 2026. Emergency consultation: $450.00. X-rays, right wrist, two series: $380.00. Closed reduction under sedation: $2,350.00. Cast and sling: $420.00. Medication: $200.00. Total paid by card: $3,800.00."
+        "content": "Hospital Santa Clara, Lisbon. Patient: Alisha Bennett. June 27, 2026. Emergency consultation: $450.00. X-rays, right wrist, two series: $380.00. Closed reduction under sedation: $2,350.00. Cast and sling: $420.00. Medication: $200.00. Total paid by card: $3,800.00."
       },
       {
         "name": "Medical report",
         "type": "medical_record",
-        "content": "Hospital Santa Clara, emergency department, June 27, 2026. Patient Aiko Tanaka, age 34, presented after a fall on a wet street one hour earlier. No relevant medical history. No regular medication. Diagnosis: displaced distal radius fracture, right wrist. Treatment: closed reduction under sedation, below-elbow cast. Fit to fly with the cast split. Follow up with an orthopedic physician at home within 10 days."
+        "content": "Hospital Santa Clara, emergency department, June 27, 2026. Patient Alisha Bennett, age 34, presented after a fall on a wet street one hour earlier. No relevant medical history. No regular medication. Diagnosis: displaced distal radius fracture, right wrist. Treatment: closed reduction under sedation, below-elbow cast. Fit to fly with the cast split. Follow up with an orthopedic physician at home within 10 days."
       }
     ],
     "status": "open"
@@ -172,7 +172,7 @@
       {
         "name": "Skylark Airways delayed baggage report",
         "type": "carrier_report",
-        "content": "Skylark Airways delayed baggage report EDI-SK-20931. Passenger Danielle Okafor arrived Edinburgh July 2, 2026 at 08:10 on SK 418. One checked bag delayed. Delivered to the passenger's hotel July 3, 2026 at 15:25."
+        "content": "Skylark Airways delayed baggage report EDI-SK-20931. Passenger Rohan Ellis arrived Edinburgh July 2, 2026 at 08:10 on SK 418. One checked bag delayed. Delivered to the passenger's hotel July 3, 2026 at 15:25."
       },
       {
         "name": "Clothing receipt",
@@ -219,12 +219,12 @@
       {
         "name": "Letter from Twiga House",
         "type": "letter",
-        "content": "Twiga House, Nairobi, July 1, 2026. To whom it may concern. I confirm that at breakfast this morning one of our Rothschild's giraffes reached through the dining room window and took the passport of our guest Mr. Oliver Grant from his table. Our staff recovered the cover and one damaged page. The passport cannot be used. We are sorry for the distress caused. Joseph Kamau, Lodge Manager."
+        "content": "Twiga House, Nairobi, July 1, 2026. To whom it may concern. I confirm that at breakfast this morning one of our Rothschild's giraffes reached through the dining room window and took the passport of our guest Mr. Kavya Brooks from his table. Our staff recovered the cover and one damaged page. The passport cannot be used. We are sorry for the distress caused. Joseph Kamau, Lodge Manager."
       },
       {
         "name": "US Embassy receipt",
         "type": "receipt",
-        "content": "US Embassy Nairobi, American Citizen Services, July 2, 2026. Emergency passport, applicant Oliver Grant. Fee paid: $165.00."
+        "content": "US Embassy Nairobi, American Citizen Services, July 2, 2026. Emergency passport, applicant Kavya Brooks. Fee paid: $165.00."
       },
       {
         "name": "Photo receipt",
@@ -266,7 +266,7 @@
       {
         "name": "Clinic bill and report",
         "type": "medical_record",
-        "content": "Bentota Bay Medical Centre, August 12, 2026. Patient: Oliver Grant, age 43. Brought in by hotel staff after being struck by a falling coconut. Bruising to the left shoulder and left side of the scalp. No loss of consciousness. Neurological examination normal. Shoulder X-ray: no fracture. No relevant medical history. Advised rest and pain relief. Consultation and X-ray: $380.00, paid."
+        "content": "Bentota Bay Medical Centre, August 12, 2026. Patient: Kavya Brooks, age 43. Brought in by hotel staff after being struck by a falling coconut. Bruising to the left shoulder and left side of the scalp. No loss of consciousness. Neurological examination normal. Shoulder X-ray: no fracture. No relevant medical history. Advised rest and pain relief. Consultation and X-ray: $380.00, paid."
       },
       {
         "name": "Pharmacy receipt",
@@ -303,7 +303,7 @@
       {
         "name": "Repair shop report",
         "type": "repair_report",
-        "content": "Mobilkliniken, Drottninggatan, Stockholm, July 14, 2026. Customer: Greg Kowalski. Smartphone inspected. Liquid damage indicators triggered, corrosion on the logic board, display not responding. Beyond economical repair."
+        "content": "Mobilkliniken, Drottninggatan, Stockholm, July 14, 2026. Customer: Devika Morgan. Smartphone inspected. Liquid damage indicators triggered, corrosion on the logic board, display not responding. Beyond economical repair."
       },
       {
         "name": "Replacement receipt",
@@ -350,7 +350,7 @@
       {
         "name": "Skylark Airways cancellation confirmation",
         "type": "letter",
-        "content": "Skylark Airways, June 16, 2026. Booking SK-J8L3QN, Dorothy Gale, Wichita to Seattle June 20 and return June 27, fare $640.00, canceled at the passenger's request. The fare is not refundable. A travel credit of $200.00 has been issued."
+        "content": "Skylark Airways, June 16, 2026. Booking SK-J8L3QN, Sameer Carter, Wichita to Seattle June 20 and return June 27, fare $640.00, canceled at the passenger's request. The fare is not refundable. A travel credit of $200.00 has been issued."
       },
       {
         "name": "Hotel and tour confirmations",
@@ -360,7 +360,7 @@
       {
         "name": "Card statement extract",
         "type": "other",
-        "content": "Card ending 1939, Dorothy Gale. April 17, 2026, Skylark Airways: $640.00. April 17, 2026, Pike Street Hotel: $1,480.00. April 20, 2026, Rainier Day Tours: $320.00."
+        "content": "Card ending 1939, Sameer Carter. April 17, 2026, Skylark Airways: $640.00. April 17, 2026, Pike Street Hotel: $1,480.00. April 20, 2026, Rainier Day Tours: $320.00."
       }
     ],
     "status": "open"
@@ -387,7 +387,7 @@
       {
         "name": "Police report",
         "type": "police_report",
-        "content": "Mossos d'Esquadra, Ciutat Vella station, Barcelona. Report 548812/2026, filed July 21, 2026 at 16:40 by Sofia Reyes, US citizen. Theft by snatching on metro line L3 at Liceu station at about 15:10 the same day. One mirrorless camera with lens, strap cut. Suspect not identified."
+        "content": "Mossos d'Esquadra, Ciutat Vella station, Barcelona. Report 548812/2026, filed July 21, 2026 at 16:40 by Tara Malhotra, US citizen. Theft by snatching on metro line L3 at Liceu station at about 15:10 the same day. One mirrorless camera with lens, strap cut. Suspect not identified."
       },
       {
         "name": "Purchase receipt",
@@ -424,12 +424,12 @@
       {
         "name": "Clinic invoice",
         "type": "invoice",
-        "content": "Desert Springs Emergency Dental, Las Vegas, June 21, 2026. Patient Stuart Price. Emergency examination: $140.00. Periapical X-ray: $150.00. Temporary bridge, tooth 10: $1,060.00. Total: $1,350.00. Paid by card."
+        "content": "Desert Springs Emergency Dental, Las Vegas, June 21, 2026. Patient Nikhil Rao. Emergency examination: $140.00. Periapical X-ray: $150.00. Temporary bridge, tooth 10: $1,060.00. Total: $1,350.00. Paid by card."
       },
       {
         "name": "Clinical notes",
         "type": "medical_record",
-        "content": "Desert Springs Emergency Dental, June 21, 2026, 10:40. Patient Stuart Price, age 47, a dentist. Tooth 10, the upper left lateral incisor, is missing. The socket is clean with a clot in place, consistent with a recent extraction using instruments. The patient believes he removed the tooth himself during the night and has no memory from about 10 pm to 9 am. He and his companions report heavy drinking through the evening of June 20, and he smelled of alcohol and was unsteady on arrival. No other injury. Treatment: exam, X-ray, temporary bridge. Advised to see his own dentist at home. Dr. R. Okafor, DDS."
+        "content": "Desert Springs Emergency Dental, June 21, 2026, 10:40. Patient Nikhil Rao, age 47, a dentist. Tooth 10, the upper left lateral incisor, is missing. The socket is clean with a clot in place, consistent with a recent extraction using instruments. The patient believes he removed the tooth himself during the night and has no memory from about 10 pm to 9 am. He and his companions report heavy drinking through the evening of June 20, and he smelled of alcohol and was unsteady on arrival. No other injury. Treatment: exam, X-ray, temporary bridge. Advised to see his own dentist at home. Dr. R. Okafor, DDS."
       }
     ],
     "status": "open"
@@ -491,7 +491,7 @@
       {
         "name": "Meridian Air property irregularity report",
         "type": "carrier_report",
-        "content": "Meridian Air property irregularity report MXP-MA-30418. Passenger Owen Gallagher arrived Milan MXP June 3, 2026 on MA 402 from Boston. One checked bag, tag MA 771204, not delivered."
+        "content": "Meridian Air property irregularity report MXP-MA-30418. Passenger Meera Collins arrived Milan MXP June 3, 2026 on MA 402 from Boston. One checked bag, tag MA 771204, not delivered."
       },
       {
         "name": "Meridian Air settlement letter",
@@ -511,7 +511,7 @@
       {
         "name": "Card statement extract",
         "type": "other",
-        "content": "Card ending 2290, Owen Gallagher. March 7, 2026, Tremont Luggage, Boston: $260.00. May 2, 2026, Beacon Hill Jewelers, Boston: $120.00."
+        "content": "Card ending 2290, Meera Collins. March 7, 2026, Tremont Luggage, Boston: $260.00. May 2, 2026, Beacon Hill Jewelers, Boston: $120.00."
       }
     ],
     "status": "open"
@@ -553,7 +553,7 @@
       {
         "name": "Police report",
         "type": "police_report",
-        "content": "Police Nationale, Gare de Lyon, Paris. Report 2026/071845, filed July 2, 2026 at 14:20 by Hadley Richards, US citizen. The complainant states that she placed a brown leather valise on the luggage rack of carriage 12 of the 12:57 service to Lausanne, left the train to make a purchase on the platform and returned about ten minutes later to find the valise missing. No witnesses. No suspect identified."
+        "content": "Police Nationale, Gare de Lyon, Paris. Report 2026/071845, filed July 2, 2026 at 14:20 by Aditya Verma, US citizen. The complainant states that she placed a brown leather valise on the luggage rack of carriage 12 of the 12:57 service to Lausanne, left the train to make a purchase on the platform and returned about ten minutes later to find the valise missing. No witnesses. No suspect identified."
       },
       {
         "name": "List of contents",
@@ -590,7 +590,7 @@
       {
         "name": "Northwind Airlines delay confirmation",
         "type": "carrier_report",
-        "content": "Northwind Airlines. Flight NW 1427 Chicago ORD to Cancun CUN, July 24, 2026. Scheduled departure 09:15. Actual departure 16:20. Cause: aircraft mechanical issue. Issued to passenger Brian O'Connell."
+        "content": "Northwind Airlines. Flight NW 1427 Chicago ORD to Cancun CUN, July 24, 2026. Scheduled departure 09:15. Actual departure 16:20. Cause: aircraft mechanical issue. Issued to passenger Priya Lawson."
       },
       {
         "name": "Receipts",
@@ -647,17 +647,17 @@
       {
         "name": "Skylark Airways property irregularity report",
         "type": "carrier_report",
-        "content": "Skylark Airways property irregularity report CUN-SK-19073. Passenger Jordan Ellis-Wright arrived Cancun CUN June 27, 2026 on SK 1440 from Kansas City. One checked bag, tag SK 402281, not delivered."
+        "content": "Skylark Airways property irregularity report CUN-SK-19073. Passenger Kabir Shah arrived Cancun CUN June 27, 2026 on SK 1440 from Kansas City. One checked bag, tag SK 402281, not delivered."
       },
       {
         "name": "Skylark Airways settlement letter",
         "type": "letter",
-        "content": "Skylark Airways, July 20, 2026. Dear Jordan Ellis-Wright, we have been unable to find your bag, tag SK 402281, and now treat it as lost. We have paid $100.00 to your card in settlement of our liability."
+        "content": "Skylark Airways, July 20, 2026. Dear Kabir Shah, we have been unable to find your bag, tag SK 402281, and now treat it as lost. We have paid $100.00 to your card in settlement of our liability."
       },
       {
         "name": "Receipts",
         "type": "receipt",
-        "content": "Plaza Outfitters, Kansas City, May 16, 2026. Three polo shirts at $65.00 each: $195.00. Two pairs of shorts at $60.00 each: $120.00. Two swimsuits at $85.00 each: $170.00. Leather sandals: $140.00. Total: $625.00. Midwest Dive and Swim, Kansas City, May 23, 2026. Snorkel mask and snorkel set: $70.00. Canvas duffel bag: $110.00. Total: $180.00. Card ending 3358, Jordan Ellis-Wright."
+        "content": "Plaza Outfitters, Kansas City, May 16, 2026. Three polo shirts at $65.00 each: $195.00. Two pairs of shorts at $60.00 each: $120.00. Two swimsuits at $85.00 each: $170.00. Leather sandals: $140.00. Total: $625.00. Midwest Dive and Swim, Kansas City, May 23, 2026. Snorkel mask and snorkel set: $70.00. Canvas duffel bag: $110.00. Total: $180.00. Card ending 3358, Kabir Shah."
       }
     ],
     "status": "open"
@@ -689,7 +689,7 @@
       {
         "name": "Airline ticket receipt",
         "type": "receipt",
-        "content": "Meridian Air, ticket issued June 21, 2026. Passenger Kate Callister. Paris CDG to Chicago ORD, economy, one way: $1,920.00."
+        "content": "Meridian Air, ticket issued June 21, 2026. Passenger Ananya Reed. Paris CDG to Chicago ORD, economy, one way: $1,920.00."
       },
       {
         "name": "Hotel statement",
@@ -721,12 +721,12 @@
       {
         "name": "Hospital discharge summary",
         "type": "medical_record",
-        "content": "HOSPITAL ANGELES DEL VALLE, MEXICO CITY. DEPARTMENT OF UROLOGY. DISCHARGE SUMMARY.\n\nPatient: Robert Haines. Date of birth: February 3, 1965. Age: 61. Nationality: United States. Admitted: July 22, 2026 at 21:40 through the emergency department. Discharged: July 24, 2026 at 11:15. Attending physician: Dr. Luis Ortega Marin, Urology.\n\nREASON FOR ADMISSION. Severe pain in the left flank radiating to the groin, of sudden onset at the patient's hotel at approximately 19:30, with nausea and two episodes of vomiting. The patient arrived by taxi and was unable to sit still during the assessment.\n\nFINDINGS ON ARRIVAL. Blood pressure 152/90. Heart rate 102, regular. Temperature 37.1 C. Oxygen saturation 94 percent on room air, consistent with the altitude of Mexico City. Marked tenderness over the left flank. Abdomen soft, no guarding. No fever and no signs of sepsis.\n\nINVESTIGATIONS. Urinalysis: blood 3+, no nitrites, no leukocytes. Complete blood count normal. Creatinine 1.3 mg/dL, mildly raised. Electrolytes normal. C-reactive protein normal. Non-contrast CT of the abdomen and pelvis on July 22: a 6 mm stone in the upper left ureter with moderate hydronephrosis of the left kidney. No stones in the right kidney. No other acute findings.\n\nHISTORY OBTAINED FROM THE PATIENT. The patient reports high blood pressure treated with lisinopril. He passed a kidney stone without treatment in 2022 and has taken potassium citrate since then. On direct questioning he describes an episode of left flank pain with visible blood in the urine in the spring of this year. He reports that he saw his urologist at home about it on May 14, 2026, that a CT scan at that visit showed a 5 mm stone in the lower part of the left kidney, that his potassium citrate was increased from 10 mEq to 20 mEq twice daily and tamsulosin was added, and that he was advised to return for repeat imaging in August, which he had not yet done. He reports that the pain settled within a few days in May, that he considered the matter dealt with and that he did not think to mention it when arranging his travel. He takes no other regular medication. No known drug allergies.\n\nDIAGNOSIS. Obstructing stone of the left ureter with hydronephrosis. In the opinion of the treating team this is the stone documented in the left kidney in May 2026, which has since moved into the ureter. Reduced fluid intake during travel and the dry air at the altitude of Mexico City, approximately 2,240 meters, may have contributed to the timing of the episode.\n\nTREATMENT IN HOSPITAL. Admitted to the urology ward. Treated with intravenous fluids, ketorolac and morphine for pain, and ondansetron for nausea. The pain did not settle overnight and kidney function did not improve, so the patient was taken to the operating room on July 23. Procedure: left ureteroscopy with laser fragmentation of the stone and placement of a ureteral stent, under general anesthesia. The stone was cleared completely. No complications. Fragments were sent for analysis and the result will follow by email.\n\nCONDITION AT DISCHARGE. Comfortable, eating and drinking normally, passing urine without difficulty. Creatinine 1.0 mg/dL on the morning of discharge. Mild discomfort from the stent, as expected.\n\nMEDICATION AT DISCHARGE. Tamsulosin 0.4 mg daily while the stent is in place. Potassium citrate 20 mEq twice daily, continued. Ibuprofen 400 mg as needed for stent discomfort. Lisinopril continued.\n\nADVICE AND FOLLOW UP. The patient should drink at least 2.5 liters of water a day. He is fit to fly home as planned. The ureteral stent must be removed by his urologist within two weeks, and he has been given a letter and the operative note to take with him. He should go to an emergency department if he develops a fever, cannot pass urine or has pain that does not respond to medication.\n\nSigned: Dr. Luis Ortega Marin, Urology. July 24, 2026."
+        "content": "HOSPITAL ANGELES DEL VALLE, MEXICO CITY. DEPARTMENT OF UROLOGY. DISCHARGE SUMMARY.\n\nPatient: Rajiv Sterling. Date of birth: February 3, 1965. Age: 61. Nationality: United States. Admitted: July 22, 2026 at 21:40 through the emergency department. Discharged: July 24, 2026 at 11:15. Attending physician: Dr. Luis Ortega Marin, Urology.\n\nREASON FOR ADMISSION. Severe pain in the left flank radiating to the groin, of sudden onset at the patient's hotel at approximately 19:30, with nausea and two episodes of vomiting. The patient arrived by taxi and was unable to sit still during the assessment.\n\nFINDINGS ON ARRIVAL. Blood pressure 152/90. Heart rate 102, regular. Temperature 37.1 C. Oxygen saturation 94 percent on room air, consistent with the altitude of Mexico City. Marked tenderness over the left flank. Abdomen soft, no guarding. No fever and no signs of sepsis.\n\nINVESTIGATIONS. Urinalysis: blood 3+, no nitrites, no leukocytes. Complete blood count normal. Creatinine 1.3 mg/dL, mildly raised. Electrolytes normal. C-reactive protein normal. Non-contrast CT of the abdomen and pelvis on July 22: a 6 mm stone in the upper left ureter with moderate hydronephrosis of the left kidney. No stones in the right kidney. No other acute findings.\n\nHISTORY OBTAINED FROM THE PATIENT. The patient reports high blood pressure treated with lisinopril. He passed a kidney stone without treatment in 2022 and has taken potassium citrate since then. On direct questioning he describes an episode of left flank pain with visible blood in the urine in the spring of this year. He reports that he saw his urologist at home about it on May 14, 2026, that a CT scan at that visit showed a 5 mm stone in the lower part of the left kidney, that his potassium citrate was increased from 10 mEq to 20 mEq twice daily and tamsulosin was added, and that he was advised to return for repeat imaging in August, which he had not yet done. He reports that the pain settled within a few days in May, that he considered the matter dealt with and that he did not think to mention it when arranging his travel. He takes no other regular medication. No known drug allergies.\n\nDIAGNOSIS. Obstructing stone of the left ureter with hydronephrosis. In the opinion of the treating team this is the stone documented in the left kidney in May 2026, which has since moved into the ureter. Reduced fluid intake during travel and the dry air at the altitude of Mexico City, approximately 2,240 meters, may have contributed to the timing of the episode.\n\nTREATMENT IN HOSPITAL. Admitted to the urology ward. Treated with intravenous fluids, ketorolac and morphine for pain, and ondansetron for nausea. The pain did not settle overnight and kidney function did not improve, so the patient was taken to the operating room on July 23. Procedure: left ureteroscopy with laser fragmentation of the stone and placement of a ureteral stent, under general anesthesia. The stone was cleared completely. No complications. Fragments were sent for analysis and the result will follow by email.\n\nCONDITION AT DISCHARGE. Comfortable, eating and drinking normally, passing urine without difficulty. Creatinine 1.0 mg/dL on the morning of discharge. Mild discomfort from the stent, as expected.\n\nMEDICATION AT DISCHARGE. Tamsulosin 0.4 mg daily while the stent is in place. Potassium citrate 20 mEq twice daily, continued. Ibuprofen 400 mg as needed for stent discomfort. Lisinopril continued.\n\nADVICE AND FOLLOW UP. The patient should drink at least 2.5 liters of water a day. He is fit to fly home as planned. The ureteral stent must be removed by his urologist within two weeks, and he has been given a letter and the operative note to take with him. He should go to an emergency department if he develops a fever, cannot pass urine or has pain that does not respond to medication.\n\nSigned: Dr. Luis Ortega Marin, Urology. July 24, 2026."
       },
       {
         "name": "Hospital itemized bill",
         "type": "invoice",
-        "content": "Hospital Angeles del Valle, Mexico City. Patient: Robert Haines. Admission July 22 to July 24, 2026. Emergency department assessment: $650.00. CT scan: $700.00. Laboratory tests: $320.00. Urology ward, two nights: $1,500.00. Ureteroscopy with laser and stent, operating room and anesthesia: $2,350.00. Physician fees: $480.00. Medication: $200.00. Total paid by card on July 24, 2026: $6,200.00."
+        "content": "Hospital Angeles del Valle, Mexico City. Patient: Rajiv Sterling. Admission July 22 to July 24, 2026. Emergency department assessment: $650.00. CT scan: $700.00. Laboratory tests: $320.00. Urology ward, two nights: $1,500.00. Ureteroscopy with laser and stent, operating room and anesthesia: $2,350.00. Physician fees: $480.00. Medication: $200.00. Total paid by card on July 24, 2026: $6,200.00."
       }
     ],
     "status": "open"
@@ -800,7 +800,7 @@
       {
         "name": "Carabinieri report",
         "type": "police_report",
-        "content": "Carabinieri, Stazione Firenze Santa Croce. Report of theft, June 22, 2026, 12:55. Reported by Hector Villanueva, United States citizen. At about 12:10 today on the Ponte alle Grazie a man riding a scooter pulled a shopping bag and a canvas daypack from the arm of the reporting person and left toward Piazza Ferrucci. Items reported stolen: one men's leather jacket, new, and one canvas daypack. Report number FI-2026-044172."
+        "content": "Carabinieri, Stazione Firenze Santa Croce. Report of theft, June 22, 2026, 12:55. Reported by Vikram Hayes, United States citizen. At about 12:10 today on the Ponte alle Grazie a man riding a scooter pulled a shopping bag and a canvas daypack from the arm of the reporting person and left toward Piazza Ferrucci. Items reported stolen: one men's leather jacket, new, and one canvas daypack. Report number FI-2026-044172."
       }
     ],
     "status": "open"
@@ -837,7 +837,7 @@
       {
         "name": "Meridian Air delay confirmation",
         "type": "carrier_report",
-        "content": "Meridian Air. Flight MA 205 Miami MIA to Bogota BOG, August 14, 2026. Scheduled departure 07:30. Actual departure 16:50. Cause: crew duty time limit, replacement crew required. Issued to passenger Victor Salazar."
+        "content": "Meridian Air. Flight MA 205 Miami MIA to Bogota BOG, August 14, 2026. Scheduled departure 07:30. Actual departure 16:50. Cause: crew duty time limit, replacement crew required. Issued to passenger Neha Patel."
       },
       {
         "name": "Receipts",
@@ -869,12 +869,12 @@
       {
         "name": "Letter from the tour guide",
         "type": "letter",
-        "content": "Bali Heritage Tours, August 19, 2026. I am a licensed guide and I accompanied Ms. Nadia Rahman at Uluwatu Temple today. At about 5 pm a long-tailed macaque took the sunglasses from her face. I offered fruit and peanuts in exchange, as we normally do. The macaque refused and dropped the sunglasses from the cliff into the sea. They could not be recovered. I Made Suardana, guide license 3381."
+        "content": "Bali Heritage Tours, August 19, 2026. I am a licensed guide and I accompanied Ms. Aarav Wilson at Uluwatu Temple today. At about 5 pm a long-tailed macaque took the sunglasses from her face. I offered fruit and peanuts in exchange, as we normally do. The macaque refused and dropped the sunglasses from the cliff into the sea. They could not be recovered. I Made Suardana, guide license 3381."
       },
       {
         "name": "Optician receipt",
         "type": "receipt",
-        "content": "Optik Denpasar, August 20, 2026. Prescription sunglasses, frame and single vision tinted lenses, for Nadia Rahman: $240.00."
+        "content": "Optik Denpasar, August 20, 2026. Prescription sunglasses, frame and single vision tinted lenses, for Aarav Wilson: $240.00."
       }
     ],
     "status": "open"
@@ -916,12 +916,12 @@
       {
         "name": "Police report",
         "type": "police_report",
-        "content": "Policia de la Ciudad, Comisaria del Turista, Avenida Corrientes 436, Buenos Aires. Report 2026-0714482, made July 6, 2026 at 15:20 by Camille Fontaine, US citizen. Robbery by two men on a motorcycle on Avenida Santa Fe at about 13:40 the same day. One tote bag with headphones, an e-reader and a game console. Suspects not identified."
+        "content": "Policia de la Ciudad, Comisaria del Turista, Avenida Corrientes 436, Buenos Aires. Report 2026-0714482, made July 6, 2026 at 15:20 by Sanya Lewis, US citizen. Robbery by two men on a motorcycle on Avenida Santa Fe at about 13:40 the same day. One tote bag with headphones, an e-reader and a game console. Suspects not identified."
       },
       {
         "name": "Electronics receipts",
         "type": "receipt",
-        "content": "Soundstage Audio, Chicago, December 3, 2025. Over-ear noise-canceling headphones: $429.00. Lakeview Books and Tech, Chicago, January 22, 2026. E-reader, 32 GB: $180.00. Arcade Row Games, Chicago, March 14, 2026. Handheld game console: $399.00. All paid by card ending 5127, Camille Fontaine."
+        "content": "Soundstage Audio, Chicago, December 3, 2025. Over-ear noise-canceling headphones: $429.00. Lakeview Books and Tech, Chicago, January 22, 2026. E-reader, 32 GB: $180.00. Arcade Row Games, Chicago, March 14, 2026. Handheld game console: $399.00. All paid by card ending 5127, Sanya Lewis."
       }
     ],
     "status": "open"
@@ -953,7 +953,7 @@
       {
         "name": "Simplon Rail delay confirmation",
         "type": "carrier_report",
-        "content": "Simplon Rail, passenger services. Train 12, Simplon Express, Istanbul to Paris. Scheduled departure from Belgrade July 20, 2026 at 21:15. Actual departure from Belgrade July 22, 2026 at 03:30. Cause: severe weather. Flash flooding washed out the line between Vinkovci and Brod. Passenger: Mrs. Caroline Hubbard, Calais coach, berth 3."
+        "content": "Simplon Rail, passenger services. Train 12, Simplon Express, Istanbul to Paris. Scheduled departure from Belgrade July 20, 2026 at 21:15. Actual departure from Belgrade July 22, 2026 at 03:30. Cause: severe weather. Flash flooding washed out the line between Vinkovci and Brod. Passenger: Mrs. Karan Mitchell, Calais coach, berth 3."
       },
       {
         "name": "Rebooking receipt",
@@ -990,12 +990,12 @@
       {
         "name": "Northwind Airlines delay certificate",
         "type": "carrier_report",
-        "content": "Northwind Airlines. Flight delay certificate, issued July 9, 2026 at the passenger's request for insurance purposes. Flight NW 418 Dallas DFW to Vancouver YVR, July 3, 2026. Scheduled departure 08:15. Actual departure 17:32. Passengers: Stephanie Marsh, Colin Marsh. Booking reference NW-K4T9PX."
+        "content": "Northwind Airlines. Flight delay certificate, issued July 9, 2026 at the passenger's request for insurance purposes. Flight NW 418 Dallas DFW to Vancouver YVR, July 3, 2026. Scheduled departure 08:15. Actual departure 17:32. Passengers: Riya Thompson, Colin Marsh. Booking reference NW-K4T9PX."
       },
       {
         "name": "Meal receipts",
         "type": "receipt",
-        "content": "Lone Star Grill, DFW terminal C, July 3, 2026, 09:05. Two breakfast tacos, two coffees: $27.00. Terminal C Deli, July 3, 2026, 13:20. Two sandwiches, two iced teas: $34.00. Card ending 1196, Stephanie Marsh."
+        "content": "Lone Star Grill, DFW terminal C, July 3, 2026, 09:05. Two breakfast tacos, two coffees: $27.00. Terminal C Deli, July 3, 2026, 13:20. Two sandwiches, two iced teas: $34.00. Card ending 1196, Riya Thompson."
       }
     ],
     "status": "open"
@@ -1022,12 +1022,12 @@
       {
         "name": "Police report",
         "type": "police_report",
-        "content": "Policia Nacional de Colombia, CAI La Candelaria, Bogota. Denuncia, July 8, 2026, 16:20. Reported by Isabel Moreno, United States citizen. At about 14:30 today on Carrera 2 a man on foot took a smartphone from the hand of the reporting person and ran toward Calle 12. Item: one smartphone, 256 GB, black. Report number BOG-2026-118734."
+        "content": "Policia Nacional de Colombia, CAI La Candelaria, Bogota. Denuncia, July 8, 2026, 16:20. Reported by Varun Das, United States citizen. At about 14:30 today on Carrera 2 a man on foot took a smartphone from the hand of the reporting person and ran toward Calle 12. Item: one smartphone, 256 GB, black. Report number BOG-2026-118734."
       },
       {
         "name": "Purchase receipt",
         "type": "receipt",
-        "content": "Queens Center Mobile, Elmhurst, March 21, 2026. Smartphone, 256 GB: $899.00. Card ending 7203, Isabel Moreno."
+        "content": "Queens Center Mobile, Elmhurst, March 21, 2026. Smartphone, 256 GB: $899.00. Card ending 7203, Varun Das."
       }
     ],
     "status": "open"

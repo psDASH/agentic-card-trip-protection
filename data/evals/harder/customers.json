@@ -106,7 +106,7 @@
   },
   {
     "customer_id": "CUS-3208",
-    "name": "Owen Gallagher",
+    "name": "Meera Collins",
     "email": "owen.gallagher@example.com",
     "phone": "+1 303 555 0192",
     "date_of_birth": "1977-03-23",
@@ -136,7 +136,7 @@
   },
   {
     "customer_id": "CUS-3210",
-    "name": "Robert Haines",
+    "name": "Rajiv Sterling",
     "email": "robert.haines@example.com",
     "phone": "+1 704 555 0145",
     "date_of_birth": "1970-10-17",
@@ -181,7 +181,7 @@
   },
   {
     "customer_id": "CUS-3213",
-    "name": "Brianna Walsh",
+    "name": "Diya Campbell",
     "email": "brianna.walsh@example.com",
     "phone": "+1 305 555 0183",
     "date_of_birth": "1996-03-09",
@@ -301,7 +301,7 @@
   },
   {
     "customer_id": "CUS-3221",
-    "name": "Oliver Grant",
+    "name": "Kavya Brooks",
     "email": "oliver.grant@example.com",
     "phone": "+1 312 555 0197",
     "date_of_birth": "1980-07-07",
