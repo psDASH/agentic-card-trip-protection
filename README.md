@@ -67,3 +67,34 @@ Run checks with `npm run check`. Live-agent execution requires a provider key; u
 5. A claims handler reviews the evidence and either approves, sends back for more information, or rejects the proposed payout. The final decision and approver identity remain auditable.
 
 This repository is a reference architecture, not a production underwriting or payments system. Integrate enterprise identity, encryption, retention controls, model governance, and payment services before deployment.
+
+## How to use
+
+### 1. Start the local services
+
+```bash
+cp .env.example .env
+# Add OPENROUTER_API_KEY only for live-agent runs.
+uv sync
+npm install
+uv run python -m backend.seed
+npm run dev
+```
+
+Open the dashboard URL printed by Vite. The FastAPI service is available at `http://127.0.0.1:8000`; its OpenAPI definition is at `/docs`.
+
+### 2. Review a claim
+
+Use the queue view to select a synthetic claim. The claim workspace shows the policy context, evidence, agent steps, calculated benefit, and current decision state. Start an adjudication to run the workflow, then inspect each deterministic tool call and policy reference.
+
+### 3. Handle an exception
+
+When the proposed payout exceeds the configured threshold or evidence is ambiguous, the workflow pauses for human review. Use the sign-off controls to approve, send the claim back for more information, or reject the proposed outcome. The resulting action is written to the audit trail.
+
+### 4. Run the test suite
+
+```bash
+npm run check
+```
+
+The automated tests use synthetic fixtures. A provider key is not required for unit, API, or dashboard tests.
