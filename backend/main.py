@@ -127,6 +127,27 @@ def health() -> dict[str, str]:
     return {"status": "ok"}
 
 
+@app.post("/api/demo/reset", operation_id="reset_demo")
+def reset_demo() -> dict[str, str]:
+    """Reset all synthetic claims and audit state to the original demo fixture."""
+    seed(database_path())
+    return {"status": "reset", "message": "Demo data reset successfully."}
+
+
+@app.post("/api/claims/{claim_id}/reset", operation_id="reset_claim")
+def reset_claim(claim_id: str, db: Database) -> Claim:
+    """Reset one claim so the adjudication test can be run again."""
+    find_claim(db, claim_id)
+    db.execute("DELETE FROM payments WHERE claim_id = ?", (claim_id,))
+    db.execute("DELETE FROM decisions WHERE claim_id = ?", (claim_id,))
+    db.execute("DELETE FROM steps WHERE claim_id = ?", (claim_id,))
+    db.execute(
+        "UPDATE claims SET status = 'waiting', thread_id = NULL WHERE claim_id = ?",
+        (claim_id,),
+    )
+    return to_claim(find_claim(db, claim_id))
+
+
 @app.get("/api/claims", operation_id="list_claims")
 def list_claims(db: Database) -> list[ClaimSummary]:
     """List every claim in the queue, in id order."""

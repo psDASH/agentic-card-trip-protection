@@ -96,6 +96,7 @@ uv run python gradio_app.py
 ```
 
 Open the local Gradio URL, refresh the queue, load a claim, run adjudication, and inspect the audit steps. Claims held for payout exceptions can be approved with a handler ID.
+If a test fails or you want to try again, use `Restart selected claim` to reset one claim, or `Reset demo data` to restore the entire synthetic queue. Errors are shown with a recovery suggestion in the UI.
 
 ### 5. Run the test suite
 

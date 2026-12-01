@@ -3,9 +3,10 @@
 from typing import Any, Literal
 
 import httpx
+import os
 from langchain_core.tools import tool
 
-BACKEND_URL = "http://localhost:8000"
+BACKEND_URL = os.getenv("AGENTIC_CARD_PROTECTION_API", "http://localhost:8000")
 
 
 def backend() -> httpx.Client:

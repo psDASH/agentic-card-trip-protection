@@ -42,27 +42,54 @@ def claim_detail(claim_id: str):
 
 def run_claim(claim_id: str):
     if not claim_id:
-        return "Enter a claim ID."
-    from agent.main import run
+        return "⚠️ Enter a claim ID first."
+    try:
+        from agent.main import run
 
-    run(claim_id, str(uuid.uuid4()))
-    return "Adjudication completed. Refresh the queue and claim detail."
+        run(claim_id, str(uuid.uuid4()))
+        return "✅ Adjudication completed. Click Load claim to view the audit trail."
+    except Exception as error:
+        return f"❌ Adjudication could not finish: {error}. Use Restart claim or Reset demo data and try again."
+
+
+def reset_demo():
+    try:
+        api("POST", "/api/demo/reset")
+        return queue(), "✅ Demo reset. Choose a claim and click Load claim to start again.", "", "", "", ""
+    except Exception as error:
+        return queue(), f"❌ Reset failed: {error}", "", "", "", ""
+
+
+def restart_claim(claim_id: str):
+    if not claim_id:
+        return "⚠️ Enter a claim ID first."
+    try:
+        api("POST", f"/api/claims/{claim_id}/reset")
+        return "✅ Claim restarted. Click Load claim, then Run adjudication."
+    except Exception as error:
+        return f"❌ Could not restart claim: {error}"
 
 
 def sign_off(claim_id: str, handler_id: str):
     if not claim_id or not handler_id:
-        return "Enter both claim and handler IDs."
-    api("POST", f"/api/claims/{claim_id}/sign-off", {"handler_id": handler_id})
-    return "Payout exception approved and recorded. Refresh the claim detail."
+        return "⚠️ Enter both claim and handler IDs."
+    try:
+        api("POST", f"/api/claims/{claim_id}/sign-off", {"handler_id": handler_id})
+        return "✅ Payout exception approved and recorded. Click Load claim to refresh."
+    except Exception as error:
+        return f"❌ Approval could not finish: {error}. Check the claim status and handler ID."
 
 
 with gr.Blocks(title="Card Trip Protection Operations Console") as demo:
     gr.Markdown("# Card Trip Protection Operations Console\nPolicy-grounded claim adjudication with auditable human approval gates.")
-    refresh = gr.Button("Refresh queue")
+    with gr.Row():
+        refresh = gr.Button("Refresh queue")
+        reset = gr.Button("Reset demo data", variant="secondary")
     queue_table = gr.Dataframe(headers=["Claim ID", "Customer", "Status", "Summary", "Payout"], interactive=False)
     claim_id = gr.Textbox(label="Claim ID", placeholder="CLM-1001")
     with gr.Row():
         load = gr.Button("Load claim")
+        restart = gr.Button("Restart selected claim")
         run_button = gr.Button("Run adjudication", variant="primary")
     detail = gr.Markdown()
     audit = gr.Markdown()
@@ -70,6 +97,8 @@ with gr.Blocks(title="Card Trip Protection Operations Console") as demo:
     message = gr.Markdown()
     handler_id = gr.Textbox(label="Handler ID for payout exception", placeholder="HND-1001")
     signoff = gr.Button("Approve exception")
+    reset.click(reset_demo, outputs=[queue_table, message, detail, audit, decision, claim_id])
+    restart.click(restart_claim, inputs=claim_id, outputs=message)
     refresh.click(queue, outputs=queue_table)
     load.click(claim_detail, inputs=claim_id, outputs=[detail, audit, decision])
     run_button.click(run_claim, inputs=claim_id, outputs=message)
