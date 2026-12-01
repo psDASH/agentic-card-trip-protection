@@ -74,14 +74,24 @@ def sign_off(claim_id: str, handler_id: str):
     if not claim_id or not handler_id:
         return "⚠️ Enter both claim and handler IDs."
     try:
+        claim = api("GET", f"/api/claims/{claim_id}")
+        if claim["status"] != "waiting_for_sign_off":
+            return (
+                f"ℹ️ This claim is currently `{claim['status']}`. "
+                "Run adjudication first; approval is available only when the claim "
+                "is waiting for sign-off."
+            )
         api("POST", f"/api/claims/{claim_id}/sign-off", {"handler_id": handler_id})
         return "✅ Payout exception approved and recorded. Click Load claim to refresh."
+    except httpx.HTTPStatusError as error:
+        detail = error.response.json().get("detail", "The approval request was rejected.")
+        return f"❌ {detail}"
     except Exception as error:
         return f"❌ Approval could not finish: {error}. Check the claim status and handler ID."
 
 
 with gr.Blocks(title="Card Trip Protection Operations Console") as demo:
-    gr.Markdown("# Card Trip Protection Operations Console\nPolicy-grounded claim adjudication with auditable human approval gates.")
+    gr.Markdown("# Card Trip Protection Operations Console\nPolicy-grounded claim adjudication with auditable human approval gates.\n\n**How to test:** Load a claim → Run adjudication → inspect the result. Use **Approve exception** only when the claim says `waiting_for_sign_off`. Valid handler IDs include `HND-01` and `HND-02`." )
     with gr.Row():
         refresh = gr.Button("Refresh queue")
         reset = gr.Button("Reset demo data", variant="secondary")
@@ -95,7 +105,7 @@ with gr.Blocks(title="Card Trip Protection Operations Console") as demo:
     audit = gr.Markdown()
     decision = gr.Markdown()
     message = gr.Markdown()
-    handler_id = gr.Textbox(label="Handler ID for payout exception", placeholder="HND-1001")
+    handler_id = gr.Textbox(label="Handler ID for payout exception", placeholder="HND-01")
     signoff = gr.Button("Approve exception")
     reset.click(reset_demo, outputs=[queue_table, message, detail, audit, decision, claim_id])
     restart.click(restart_claim, inputs=claim_id, outputs=message)
