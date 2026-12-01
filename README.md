@@ -35,8 +35,6 @@ flowchart LR
 - `agent/` — policy-grounded adjudication agent and domain tools.
 - `context/` — policy wording, benefit rules, data dictionary, and reference facts.
 - `data/` — synthetic policies, claims, customers, and benefit plans.
-- `dashboard/` — React operations console for queue review and adjudication.
-- `e2e/` — browser-level workflow coverage.
 
 ## Local setup
 
@@ -50,7 +48,7 @@ npm install
 npm run dev
 ```
 
-The API runs on `http://127.0.0.1:8000`; the dashboard runs on the Vite development URL shown by npm. To seed synthetic claim data:
+The API runs on `http://127.0.0.1:8000`; the Gradio console runs at the local URL it prints To seed synthetic claim data:
 
 ```bash
 uv run python -m backend.seed
@@ -80,7 +78,7 @@ uv run python -m backend.seed
 uv run uvicorn backend.main:app --reload
 ```
 
-Open the dashboard URL printed by Vite. The FastAPI service is available at `http://127.0.0.1:8000`; its OpenAPI definition is at `/docs`.
+Open the Gradio URL printed by the Python process. The FastAPI service is available at `http://127.0.0.1:8000`; its OpenAPI definition is at `/docs`.
 
 ### 2. Review a claim
 
@@ -103,7 +101,7 @@ Open the local Gradio URL, refresh the queue, load a claim, run adjudication, an
 ### 5. Run the test suite
 
 ```bash
-npm run check
+uv run pytest
 ```
 
-The automated tests use synthetic fixtures. A provider key is not required for unit, API, or dashboard tests.
+The automated tests use synthetic fixtures. A provider key is not required for unit and API tests.
