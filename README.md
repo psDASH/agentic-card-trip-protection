@@ -91,7 +91,17 @@ Use the queue view to select a synthetic claim. The claim workspace shows the po
 
 When the proposed payout exceeds the configured threshold or evidence is ambiguous, the workflow pauses for human review. Use the sign-off controls to approve, send the claim back for more information, or reject the proposed outcome. The resulting action is written to the audit trail.
 
-### 4. Run the test suite
+### 4. Use the Python Gradio console
+
+With the API running, launch the Python-only operations UI in a second terminal:
+
+```bash
+uv run python gradio_app.py
+```
+
+Open the local Gradio URL, refresh the queue, load a claim, run adjudication, and inspect the audit steps. Claims held for payout exceptions can be approved with a handler ID.
+
+### 5. Run the test suite
 
 ```bash
 npm run check
