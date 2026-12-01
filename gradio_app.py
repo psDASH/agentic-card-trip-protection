@@ -5,9 +5,11 @@ import uuid
 
 import gradio as gr
 import httpx
-from dotenv import set_key
+from dotenv import load_dotenv, set_key
 
+load_dotenv()
 API_URL = os.getenv("AGENTIC_CARD_PROTECTION_API", "http://127.0.0.1:8000")
+KEY_CONFIGURED = bool(os.getenv("OPENROUTER_API_KEY"))
 
 
 def api(method: str, path: str, payload: dict | None = None):
@@ -23,7 +25,7 @@ def save_openrouter_key(key: str):
         return "⚠️ Enter an OpenRouter key first."
     set_key(".env", "OPENROUTER_API_KEY", key)
     os.environ["OPENROUTER_API_KEY"] = key
-    return "✅ Key saved locally in .env. It is not displayed or committed."
+    return "✅ Local key detected and saved in .env. It is not displayed or committed."
 
 
 def clear_openrouter_key():
@@ -109,14 +111,14 @@ def sign_off(claim_id: str, handler_id: str):
 
 with gr.Blocks(title="Card Trip Protection Operations Console") as demo:
     gr.Markdown("# Card Trip Protection Operations Console\nPolicy-grounded claim adjudication with auditable human approval gates.\n\n**How to test:** Load a claim → Run adjudication → inspect the result. Use **Human approval (HITL)** only when the claim says `waiting_for_sign_off`. Valid handler IDs include `HND-01` and `HND-02`.")
-    with gr.Accordion("🔐 First-run setup: save OpenRouter key locally", open=True):
+    with gr.Accordion("🔐 First-run setup: save OpenRouter key locally", open=not KEY_CONFIGURED, visible=not KEY_CONFIGURED) as key_panel:
         gr.Markdown("Your key is masked and saved only to `.env` in this local checkout. It is never shown in the UI or committed to Git.")
         with gr.Row():
             openrouter_key = gr.Textbox(label="OpenRouter API key", placeholder="sk-or-v1-…", type="password")
             save_key = gr.Button("Save key locally", variant="primary")
             clear_key = gr.Button("Clear from memory")
-        key_status = gr.Markdown()
-        save_key.click(save_openrouter_key, inputs=openrouter_key, outputs=key_status)
+        key_status = gr.Markdown("✅ A local OpenRouter key is configured." if KEY_CONFIGURED else "")
+        save_key.click(save_openrouter_key, inputs=openrouter_key, outputs=key_status).then(lambda: gr.update(visible=False), outputs=key_panel)
         clear_key.click(clear_openrouter_key, outputs=key_status)
     with gr.Row():
         refresh = gr.Button("Refresh queue")
