@@ -53,7 +53,7 @@ The API runs on `http://127.0.0.1:8000`. In a second terminal, launch `uv run py
 uv run python -m backend.seed
 ```
 
-Run backend checks with `uv run pytest`. Live-agent execution requires a provider key; unit and UI tests use deterministic fixtures and do not require one.
+Run backend checks with `uv run pytest`. Live-agent execution requires an OpenRouter key; the default `openrouter/free` router selects an available free model; unit and UI tests use deterministic fixtures and do not require one.
 
 ## Sample claim adjudication walkthrough
 

@@ -19,7 +19,7 @@ from agent.tools import TOOLS, request
 load_dotenv(override=True)
 
 OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
-DEFAULT_MODEL = "openai/gpt-6-luna"
+DEFAULT_MODEL = "openrouter/free"
 
 
 def model() -> ChatOpenAI:
