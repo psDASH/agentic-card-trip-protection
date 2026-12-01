@@ -56,7 +56,7 @@ The API runs on `http://127.0.0.1:8000`; the dashboard runs on the Vite developm
 uv run python -m backend.seed
 ```
 
-Run checks with `npm run check`. Live-agent execution requires a provider key; unit and UI tests use deterministic fixtures and do not require one.
+Run backend checks with `uv run pytest`. Live-agent execution requires a provider key; unit and UI tests use deterministic fixtures and do not require one.
 
 ## Sample claim adjudication walkthrough
 
@@ -76,9 +76,8 @@ This repository is a reference architecture, not a production underwriting or pa
 cp .env.example .env
 # Add OPENROUTER_API_KEY only for live-agent runs.
 uv sync
-npm install
 uv run python -m backend.seed
-npm run dev
+uv run uvicorn backend.main:app --reload
 ```
 
 Open the dashboard URL printed by Vite. The FastAPI service is available at `http://127.0.0.1:8000`; its OpenAPI definition is at `/docs`.
