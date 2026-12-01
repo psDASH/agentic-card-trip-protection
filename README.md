@@ -38,17 +38,16 @@ flowchart LR
 
 ## Local setup
 
-Requirements: Python 3.12+, `uv`, Node.js 22+, and npm.
+Requirements: Python 3.12+ and `uv`.
 
 ```bash
 cp .env.example .env
 # Set OPENROUTER_API_KEY only if running the live agent.
 uv sync
-npm install
-npm run dev
+uv run uvicorn backend.main:app --reload
 ```
 
-The API runs on `http://127.0.0.1:8000`; the Gradio console runs at the local URL it prints To seed synthetic claim data:
+The API runs on `http://127.0.0.1:8000`. In a second terminal, launch `uv run python gradio_app.py` for the Gradio console. To seed synthetic claim data:
 
 ```bash
 uv run python -m backend.seed
